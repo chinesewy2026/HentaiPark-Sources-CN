@@ -12,7 +12,7 @@
       "description": "中文小说站，支持最新、搜索与正文阅读",
       "file": "piquge.js",
       "apiVersion": 2,
-      "sha256": "715cdcfb532fa88c30778265cd1c20ea8e722e6224cb80d76d28534d1569c9bc"
+      "sha256": "bad1b5e3ba4a23b83be17cacea501272a424e5ad552f1e00636f06bceaad312b"
     },
     {
       "key": "qqxsw",
@@ -24,7 +24,7 @@
       "description": "中文小说站，支持最新、搜索与正文阅读",
       "file": "qqxsw.js",
       "apiVersion": 2,
-      "sha256": "5e65184a7e2466674ae1873c535099686761397bb098a43952eb9f5459e29898"
+      "sha256": "5200c09f5375f446caa52a0619ab44ecf7a171ae74fba4b23a05aad5c011000f"
     },
     {
       "key": "biquge520com",
@@ -36,7 +36,7 @@
       "description": "中文小说站，支持最新、搜索与正文阅读",
       "file": "biquge520com.js",
       "apiVersion": 2,
-      "sha256": "8279099a5c0f5f25f5119e34ac6f1842fe8d906e4b9662e2d039bfc85a185d26"
+      "sha256": "9e9d59af81cfae5f4d455b573574f9ba00e137b5af7c3cbc7eaa4eedb52e35a5"
     },
     {
       "key": "xbiquge123",
@@ -48,7 +48,7 @@
       "description": "中文小说站，支持最新、搜索与正文阅读",
       "file": "xbiquge123.js",
       "apiVersion": 2,
-      "sha256": "e69b2214839efa71c7ac87f517ee605e0b811a07b8694ae60cb2480d15ee0385"
+      "sha256": "5a61e3def4c17eb12cdc28db1871b79f40b7e70b966054987c022fedeeab9633"
     },
     {
       "key": "bqgxyz",
@@ -60,7 +60,7 @@
       "description": "中文小说站，支持最新、搜索与正文阅读",
       "file": "bqgxyz.js",
       "apiVersion": 2,
-      "sha256": "d2b32f855c4dd297b998d32e1c30fa4e8244ff2de4a797d4ef99bb38486a30c8"
+      "sha256": "c85edbab467d610ef11dbac3797d9c7894c0486c7af194badb04d8da0d3fb504"
     },
     {
       "key": "biqu100",
@@ -72,7 +72,7 @@
       "description": "中文小说站，支持最新、搜索与正文阅读",
       "file": "biqu100.js",
       "apiVersion": 2,
-      "sha256": "786568b824f3f2e7fc30f9a54522e358cbe27bd85e642a499dac03a06c40bd8e"
+      "sha256": "e1f32b9edfc28e5c2a03084cdcfc4996d71b84f0053fd805f6c85be1e1b777c7"
     },
     {
       "key": "xbqg777",
@@ -84,7 +84,7 @@
       "description": "中文小说站，支持最新、搜索与正文阅读",
       "file": "xbqg777.js",
       "apiVersion": 2,
-      "sha256": "1891ff7d6fa03420aa8c21a184b7b7ac0a757f978f2155095eceac62aa26acfa"
+      "sha256": "94a9a7a6dda2454f1af10c8aaeb558cea2cf422f145db3fbf7d1114a77948c29"
     },
     {
       "key": "qbxsnet",
@@ -96,7 +96,7 @@
       "description": "中文小说站，支持最新、搜索与正文阅读",
       "file": "qbxsnet.js",
       "apiVersion": 2,
-      "sha256": "86af5722e9843eeaf558acf9ff7abbc17db35a4c211d03d7caa47a6953b4d714"
+      "sha256": "f29271f9f45d19c4113162b7a72062f1ff0cf57d8f9c5c3de623bb59613aaf43"
     },
     {
       "key": "twmangacom",
@@ -228,7 +228,7 @@
       "description": "中文 cosplay/写真图集，支持最新与搜索",
       "file": "4khdcom.js",
       "apiVersion": 2,
-      "sha256": "f11bbeacc2b8d138667df14ca5724d324a2604ddf2c3b8bfd1cc57c933b0c607"
+      "sha256": "b3c8f099d3a41126a4e15e19f026161c461915faa7971133ffffec3392c6a515"
     },
     {
       "key": "4kupnet",
@@ -240,7 +240,7 @@
       "description": "中文 cosplay/写真图集，支持最新与搜索",
       "file": "4kupnet.js",
       "apiVersion": 2,
-      "sha256": "263d98fd27167f24cfe1b418eb65244e54e5dd142ff21d73ae55b52efcdf3270"
+      "sha256": "3e9330e9f421ed4319808d29fa268b3a8e404ff27aa1944e1e3b6e394fb2d49a"
     },
     {
       "key": "ciyuanbaoxiang",
@@ -252,7 +252,7 @@
       "description": "中文 cosplay/写真图集，支持最新与搜索",
       "file": "ciyuanbaoxiang.js",
       "apiVersion": 2,
-      "sha256": "68aa07c6678f008b0c82b5c6614be048ca09f06f4291cb6e2dea0f1a768f9a46"
+      "sha256": "32851ede474268fb52860c87698ba6df36a9a40e46f87a6828775d5461d07e2a"
     },
     {
       "key": "cosmeitu",
@@ -264,7 +264,7 @@
       "description": "中文 cosplay/写真图集，支持最新与搜索",
       "file": "cosmeitu.js",
       "apiVersion": 2,
-      "sha256": "233325c50207a7a2e5f4a40b7e22318132506ff1d4d30e61b671b2aa0bec0845"
+      "sha256": "bdc4b7b468876fb350ad29701c85aa0917e3c62c9b473ebf499547c13f4fc659"
     },
     {
       "key": "zhuenci",
@@ -276,7 +276,7 @@
       "description": "中文 cosplay/写真图集，支持最新与搜索",
       "file": "zhuenci.js",
       "apiVersion": 2,
-      "sha256": "fbcf324431ccbdf9049436cdfadb8cdb3bf3cc3e6446c098c2fc9a6f2102d381"
+      "sha256": "bfdb827d949117c5b912fcbd6c8e485ca0136a394de2e910389bb9cd45004801"
     },
     {
       "key": "asuratoonsinfo",
